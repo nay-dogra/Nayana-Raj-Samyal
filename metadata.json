@@ -1,0 +1,6 @@
+{
+  "name": "USD/INR Exchange Rate Misalignment & Carry Trade Analysis",
+  "description": "Macroeconomic research dashboard analyzing USD/INR Purchasing Power Parity misalignment and India–US uncovered carry trade performance from 2012 to 2025 using FRED annual data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
